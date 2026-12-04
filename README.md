@@ -1,1 +1,5 @@
-# ECP-Net
+Coarse-to-fine pyramid-based medical image registration enables the estimation of large deformations but suffers from error propagation, where inaccuracies at coarser scales mislead finer-scale refinement. To address this, ECP-Net, an unsupervised deformable medical image registration framework, is proposed to mitigate error accumulation at both the feature and deformation levels. First, an Error-Aware Feature Refinement integrates appearance reliability, local structure, and motion correspondence to suppress misleading responses and produce reliable matching features. Second, a Self-Verified Residual Refinement and Correction (SRRC) treats decoder-predicted residuals as candidate updates, derives a voxel-wise reliability gate by comparing local matching errors, and selectively corrects unreliable updates using feature and motion feedback. During inference, SRRC can be applied recursively under a mean matching-error criterion, enabling adaptive refinement without additional model parameters. Extensive experiments
+demonstrate that ECP-Net achieves the highest Dice scores
+among the compared methods, reaching 81.6\%, 66.6\%, and
+68.0\% on the ACDC, MindBoggle, and FLARE22 datasets,
+respectively.
